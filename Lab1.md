@@ -1,4 +1,4 @@
-### ## # Task1 
+### Task1 
 Pseudo Code Link(OddManOut)  
 https://github.com/gt784/BigDataAnalytictcsProject/tree/master/Source
 
