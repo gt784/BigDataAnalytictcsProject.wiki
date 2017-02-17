@@ -11,9 +11,7 @@ Took 15 images in each category for training the model and 5 images in each cate
 ![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Source/Lab4/ScreenShots/trainingandtestingdata.JPG)  
 
 ### Sample Screen shots of the training data:  
-
-
-
+![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Source/Lab4/ScreenShots/training1.JPG)  ![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Source/Lab4/ScreenShots/training2.JPG)![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Source/Lab4/ScreenShots/training3.JPG)  
 
 Screen shot of the generated model using decision Tree:  
 ![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Source/Lab4/ScreenShots/DecisionTreeModel.JPG)   
