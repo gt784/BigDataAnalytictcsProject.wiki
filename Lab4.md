@@ -8,7 +8,12 @@ In this Tutorial I implemented the Image Classification for images in sports Cat
 5. Tennis  
 ## Training and Testing the Model:  
 Took 15 images in each category for training the model and 5 images in each category for testing the model.  
-![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Source/Lab4/ScreenShots/trainingandtestingdata.JPG)
+![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Source/Lab4/ScreenShots/trainingandtestingdata.JPG)  
+
+### Sample Screen shots of the training data:  
+
+
+
 
 Screen shot of the generated model using decision Tree:  
 ![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Source/Lab4/ScreenShots/DecisionTreeModel.JPG)   
