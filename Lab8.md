@@ -23,7 +23,10 @@ As I was not able to visualize the results using matplots for the above task I u
 ![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Document/Lab8%20Screenshots/mnist%20screenshots/histogram1.png)  
 
 ## Develop a Cardboard App that is relevant to your own project  
-Our Project is related to sports domain. Therefore I implemented this task for a sports video. I downloaded a 360 degree sports video which is a racing video and gave as input to visualize the video using Cardboard app on an android phone. below are the a few screen shots of the app developed.  
+Our Project is related to sports domain. Therefore I implemented this task for a sports video. I downloaded a 360 degree sports video which is a racing video and gave as input to visualize the video using Cardboard app on an android phone.   
+  
+Video can be found here:   [Video Link](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Source/Lab8/CardBoard%20App/racing.mp4)  
+Below are the a few screen shots of the app developed.    
   
 ![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Document/Lab8%20Screenshots/Cardboard%20app%20Screenshots/Racing%202.png)  
   ![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Document/Lab8%20Screenshots/Cardboard%20app%20Screenshots/racing%203.png)  
@@ -31,6 +34,11 @@ Our Project is related to sports domain. Therefore I implemented this task for a
 ![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Document/Lab8%20Screenshots/Cardboard%20app%20Screenshots/racing%207.png)  
   ![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Document/Lab8%20Screenshots/Cardboard%20app%20Screenshots/racing%209.png)
 
+### more screen schots are uploaded in the document folder. Please find the link below.  
+https://github.com/gt784/BigDataAnalytictcsProject/tree/master/Document/Lab8%20Screenshots/Cardboard%20app%20Screenshots    
+  
+
+Code link For Card board App:https://github.com/gt784/BigDataAnalytictcsProject/tree/master/Source/Lab8/CardBoard%20App
 
    
 
