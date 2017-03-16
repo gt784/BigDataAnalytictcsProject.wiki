@@ -1,10 +1,18 @@
 # Lab8 Report:
 ## 1. a. Implement SoftMax Classification for Image Dataset that is not covered in class. Report accuracy
-For this tutorial I tried to implement Softmax classification for Email data to classify the data into Spam and Non spam emails. I used an online reference for this task and found the sample code. I tried to understand the code and execute it. the code works fine but there is an issue with visualization with matplot. Plots display function never works on my system. The code for this task can be found at.  
+For this tutorial I tried to implement Softmax classification for Email data to classify the data into Spam and Non spam emails. I used an online reference for this task and found the sample code. I tried to understand the code and execute it.  The code for this task can be found at.  
     
 Code: https://github.com/gt784/BigDataAnalytictcsProject/tree/master/Source/Lab8/Softmax_Classification_EmailData    
+  
+Sample Screen shots Of the tensorflow Visualization board.  
+  ![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Document/Lab8%20Screenshots/email_classf_screenshots/graphs_email.png)  
 
-As I was not able to visualize the results using matplots for the above task I used our lab tutorial for visualization. Also, I have added extra Logging info for the test. The Model generated was very good that it recorded 98% accuracy.  
+![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Document/Lab8%20Screenshots/email_classf_screenshots/distributions_email.png)  
+  ![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Document/Lab8%20Screenshots/email_classf_screenshots/histogram_email.png)  
+  
+
+
+In Addition to the above task I executed our lab tutorial for MNIST data and visualized using tensorflow Visualization Board. Also, I have added extra Logging info for the test. The Model generated was very good that it recorded 98% accuracy.  
 ### Below are the Screenshots of training and testing.  
 1. Test logs ScreenShot:  
 ![TestLogs](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Document/Lab8%20Screenshots/mnist%20screenshots/testlogs.png)   
