@@ -1,5 +1,5 @@
 # Lab8 Report:
-## a. Implement SoftMax Classification for Image Dataset that is not covered in class. Report accuracy
+## 1. a. Implement SoftMax Classification for Image Dataset that is not covered in class. Report accuracy
 For this tutorial I tried to implement Softmax classification for Email data to classify the data into Spam and Non spam emails. I used an online reference for this task and found the sample code. I tried to understand the code and execute it. the code works fine but there is an issue with visualization with matplot. Plots display function never works on my system. The code for this task can be found at.  
     
 Code: https://github.com/gt784/BigDataAnalytictcsProject/tree/master/Source/Lab8/Softmax_Classification_EmailData    
@@ -20,9 +20,10 @@ As I was not able to visualize the results using matplots for the above task I u
 ![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Document/Lab8%20Screenshots/mnist%20screenshots/distributions1.png)  
 ### Visualization of Histograms:  
 ![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Document/Lab8%20Screenshots/mnist%20screenshots/histogram.png)  
-![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Document/Lab8%20Screenshots/mnist%20screenshots/histogram1.png)  
+![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Document/Lab8%20Screenshots/mnist%20screenshots/histogram1.png)    
+  
 
-## Develop a Cardboard App that is relevant to your own project  
+## 2. Develop a Cardboard App that is relevant to your own project  
 Our Project is related to sports domain. Therefore I implemented this task for a sports video. I downloaded a 360 degree sports video which is a racing video and gave as input to visualize the video using Cardboard app on an android phone.   
   
 Video can be found here:   [Video Link](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Source/Lab8/CardBoard%20App/racing.mp4)  
