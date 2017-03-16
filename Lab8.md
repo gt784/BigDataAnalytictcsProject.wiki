@@ -1,7 +1,37 @@
 # Lab8 Report:
-## Write a TensorFlow program for the following Task. a. Implement SoftMax Classification for Image Dataset that is not covered in class. Report accuracy
-For this tutorial I tried to implement Softmax classification for Email data to classify the data into Spam and Non spam emails. I used an online reference for this task and found the sample code. I tried to understand the code and execute it. the code works fine but there is an issue with visualization with matplot. Plots display function never works on my system. The code for this task can be found at.
-Code:
-As I was not able to visualize the for the above task I used out our lab tutorial for visualization. 
-I have added extra Logging info for the test 
-b.Visualizations(Tensor Board): 
+## a. Implement SoftMax Classification for Image Dataset that is not covered in class. Report accuracy
+For this tutorial I tried to implement Softmax classification for Email data to classify the data into Spam and Non spam emails. I used an online reference for this task and found the sample code. I tried to understand the code and execute it. the code works fine but there is an issue with visualization with matplot. Plots display function never works on my system. The code for this task can be found at.  
+    
+Code: https://github.com/gt784/BigDataAnalytictcsProject/tree/master/Source/Lab8/Softmax_Classification_EmailData    
+
+As I was not able to visualize the results using matplots for the above task I used our lab tutorial for visualization. Also, I have added extra Logging info for the test. The Model generated was very good that it recorded 98% accuracy.  
+### Below are the Screenshots of training and testing.  
+1. Test logs ScreenShot:  
+![TestLogs](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Document/Lab8%20Screenshots/mnist%20screenshots/testlogs.png)   
+2. Screen shot of the training the model:   
+![training the model](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Document/Lab8%20Screenshots/mnist%20screenshots/train.png)
+3. Screen Shot for testing the model.  
+  ![testing the model](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Document/Lab8%20Screenshots/mnist%20screenshots/test_results.png)  
+## b.Visualizations(Tensor Board):  
+### visualization of the graphs:  
+![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Document/Lab8%20Screenshots/mnist%20screenshots/graphs.png)  
+### Visualization of Distributions  
+![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Document/Lab8%20Screenshots/mnist%20screenshots/distributions.png)  
+![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Document/Lab8%20Screenshots/mnist%20screenshots/distributions1.png)  
+### Visualization of Histograms:  
+![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Document/Lab8%20Screenshots/mnist%20screenshots/histogram.png)  
+![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Document/Lab8%20Screenshots/mnist%20screenshots/histogram1.png)  
+
+## Develop a Cardboard App that is relevant to your own project  
+Our Project is related to sports domain. Therefore I implemented this task for a sports video. I downloaded a 360 degree sports video which is a racing video and gave as input to visualize the video using Cardboard app on an android phone. below are the a few screen shots of the app developed.  
+  
+![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Document/Lab8%20Screenshots/Cardboard%20app%20Screenshots/Racing%202.png)  
+  ![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Document/Lab8%20Screenshots/Cardboard%20app%20Screenshots/racing%203.png)  
+  ![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Document/Lab8%20Screenshots/Cardboard%20app%20Screenshots/Racing%204.png)  
+![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Document/Lab8%20Screenshots/Cardboard%20app%20Screenshots/racing%207.png)  
+  ![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Document/Lab8%20Screenshots/Cardboard%20app%20Screenshots/racing%209.png)
+
+
+   
+
+
