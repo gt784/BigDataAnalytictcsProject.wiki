@@ -1,5 +1,5 @@
 # Lab 10 Report
-## TensorFlow Programming:  
+## 1. TensorFlow Programming:  
 In this task I trained the final layer in Google's Inception Convolution Neural Net for Image Classification for sports category. I considered three classes as three different sports. The three classes are:   
 1. Cricket  
 2. Basket Ball  
