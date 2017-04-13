@@ -19,4 +19,4 @@ For this task I generated the the Image captions for sports which is related to 
 For this task I tried to generate a conversation app by integrating the Heroku services. First I deployed TensorFlow on Heroku. Then created a google conversation app by importing the zip file which contained intents and actions in JSON format. Then Used heroku Restful Services to connect to Conversation app as showed on tutorial. Then followed steps to build the UI locally. Screenshots are included below.
 ![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Document/Lab11%20Screenshots/Conversation%20app%20screenshots/heroku1.png)    
   ![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Document/Lab11%20Screenshots/Conversation%20app%20screenshots/heroku2.png)    
-  ![](https://github.com/gt784/BigDataAnalytictcsProject/blob/master/Document/Lab11%20Screenshots/Conversation%20app%20screenshots/conversation.png)    
+  ![]   
